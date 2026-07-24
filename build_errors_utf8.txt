@@ -1,0 +1,87 @@
+src/components/FramerPageFrame.tsx(33,9): error TS7034: Variable 'currentProject' implicitly has type 'any' in some locations where its type cannot be determined.
+src/components/FramerPageFrame.tsx(40,54): error TS7005: Variable 'currentProject' implicitly has an 'any' type.
+src/components/FramerPageFrame.tsx(77,58): error TS2339: Property 'attribs' does not exist on type 'ParentNode'.
+  Property 'attribs' does not exist on type 'CDATA'.
+src/components/FramerPageFrame.tsx(82,57): error TS2339: Property 'attribs' does not exist on type 'ParentNode'.
+  Property 'attribs' does not exist on type 'CDATA'.
+src/components/FramerPageFrame.tsx(87,57): error TS2339: Property 'attribs' does not exist on type 'ParentNode'.
+  Property 'attribs' does not exist on type 'CDATA'.
+src/components/FramerPageFrame.tsx(92,65): error TS2339: Property 'attribs' does not exist on type 'ParentNode'.
+  Property 'attribs' does not exist on type 'CDATA'.
+src/components/FramerPageFrame.tsx(97,65): error TS2339: Property 'attribs' does not exist on type 'ParentNode'.
+  Property 'attribs' does not exist on type 'CDATA'.
+src/components/FramerPageFrame.tsx(102,67): error TS2339: Property 'attribs' does not exist on type 'ParentNode'.
+  Property 'attribs' does not exist on type 'CDATA'.
+src/components/FramerPageFrame.tsx(112,57): error TS2339: Property 'attribs' does not exist on type 'ParentNode'.
+  Property 'attribs' does not exist on type 'CDATA'.
+src/components/ui/Button.tsx(125,93): error TS2322: Type '{ children: Element; color: string; weight: string; }' is not assignable to type 'SVGProps<SVGGElement>'.
+  Property 'weight' does not exist on type 'SVGProps<SVGGElement>'. Did you mean 'height'?
+src/components/ui/Button.tsx(157,8): error TS2322: Type '{ children: Element; className: string; style: CSSProperties; initial: string; whileHover: string; animate: string; variants: { rest: { y: number; scale: number; }; hover: { ...; }; }; ... 5 more ...; "data-framer-name": string; }' is not assignable to type 'Omit<HTMLMotionProps<"a">, "ref">'.
+  Types of property 'transition' are incompatible.
+    Type '{ type: string; stiffness: number; damping: number; }' is not assignable to type 'Transition<any> | undefined'.
+      Type '{ type: string; stiffness: number; damping: number; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+        Type '{ type: string; stiffness: number; damping: number; }' is not assignable to type 'ValueAnimationTransition<any>'.
+          Types of property 'type' are incompatible.
+            Type 'string' is not assignable to type 'AnimationGeneratorType | undefined'.
+src/components/ui/Button.tsx(170,6): error TS2322: Type '{ children: Element; className: string; style: CSSProperties; initial: string; whileHover: string; animate: string; variants: { rest: { y: number; scale: number; }; hover: { ...; }; }; whileTap: { ...; }; transition: { ...; }; type: "button"; "data-framer-name": string; }' is not assignable to type 'Omit<HTMLMotionProps<"button">, "ref">'.
+  Types of property 'transition' are incompatible.
+    Type '{ type: string; stiffness: number; damping: number; }' is not assignable to type 'Transition<any> | undefined'.
+      Type '{ type: string; stiffness: number; damping: number; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+        Type '{ type: string; stiffness: number; damping: number; }' is not assignable to type 'ValueAnimationTransition<any>'.
+          Types of property 'type' are incompatible.
+            Type 'string' is not assignable to type 'AnimationGeneratorType | undefined'.
+src/components/ui/Footer.tsx(234,15): error TS7006: Parameter 'domNode' implicitly has an 'any' type.
+src/components/ui/Footer.tsx(254,27): error TS2345: Argument of type 'ChildNode[]' is not assignable to parameter of type 'DOMNode[]'.
+  Type 'ChildNode' is not assignable to type 'DOMNode'.
+    Type 'CDATA' is not assignable to type 'DOMNode'.
+      Type 'CDATA' is missing the following properties from type 'Element': name, attribs, tagName, attributes
+src/components/ui/Footer.tsx(256,27): error TS2345: Argument of type 'ChildNode[]' is not assignable to parameter of type 'DOMNode[]'.
+  Type 'ChildNode' is not assignable to type 'DOMNode'.
+    Type 'CDATA' is not assignable to type 'DOMNode'.
+      Type 'CDATA' is missing the following properties from type 'Element': name, attribs, tagName, attributes
+src/components/ui/Footer.tsx(283,27): error TS2345: Argument of type 'ChildNode[]' is not assignable to parameter of type 'DOMNode[]'.
+  Type 'ChildNode' is not assignable to type 'DOMNode'.
+    Type 'CDATA' is not assignable to type 'DOMNode'.
+      Type 'CDATA' is missing the following properties from type 'Element': name, attribs, tagName, attributes
+src/components/ui/Footer.tsx(305,29): error TS2345: Argument of type 'ChildNode[]' is not assignable to parameter of type 'DOMNode[]'.
+  Type 'ChildNode' is not assignable to type 'DOMNode'.
+    Type 'CDATA' is not assignable to type 'DOMNode'.
+      Type 'CDATA' is missing the following properties from type 'Element': name, attribs, tagName, attributes
+src/components/ui/Footer.tsx(320,29): error TS2345: Argument of type 'ChildNode[]' is not assignable to parameter of type 'DOMNode[]'.
+  Type 'ChildNode' is not assignable to type 'DOMNode'.
+    Type 'CDATA' is not assignable to type 'DOMNode'.
+      Type 'CDATA' is missing the following properties from type 'Element': name, attribs, tagName, attributes
+src/components/ui/Footer.tsx(334,27): error TS2345: Argument of type 'ChildNode[]' is not assignable to parameter of type 'DOMNode[]'.
+  Type 'ChildNode' is not assignable to type 'DOMNode'.
+    Type 'CDATA' is not assignable to type 'DOMNode'.
+      Type 'CDATA' is missing the following properties from type 'Element': name, attribs, tagName, attributes
+src/pages/ProjectDetails.tsx(33,63): error TS2322: Type '{ children: (Element | null | undefined)[]; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLElement>, HTMLElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLElement>, HTMLElement>'.
+src/pages/ProjectDetails.tsx(40,67): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; style: { opacity: number; transform: "translateY(0px)"; transition: "all 0.5s ease-out 0.1s"; }; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(41,67): error TS2322: Type '{ children: Element; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(42,72): error TS2322: Type '{ children: ("" | Element | undefined)[]; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(43,72): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(45,73): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(58,72): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(71,72): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(100,74): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLElement>, HTMLElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLElement>, HTMLElement>'.
+src/pages/ProjectDetails.tsx(101,72): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(114,68): error TS2322: Type '{ children: Element; className: string; "data-framer-name": string; name: string; style: { position: "relative"; marginTop: string; borderRadius: string; overflow: "hidden"; height: string; }; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(123,69): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; style: { marginTop: string; }; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(124,71): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; style: { opacity: number; transform: "none"; }; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(125,77): error TS2322: Type '{ children: Element[]; className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+src/pages/ProjectDetails.tsx(126,78): error TS2322: Type '{ className: string; "data-framer-name": string; name: string; }' is not assignable to type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
+  Property 'name' does not exist on type 'DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>'.
